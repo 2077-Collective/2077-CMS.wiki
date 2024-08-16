@@ -1,5 +1,3 @@
-# 2077-CMS Project Wiki
-
 ---
 
 ## Overview
