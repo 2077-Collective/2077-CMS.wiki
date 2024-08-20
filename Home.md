@@ -2,7 +2,7 @@
 
 ## Overview
 
-The **2077-CMS** project is a custom-built content management system (CMS) designed to manage and publish articles with advanced features such as scheduling, filtering by status, and integration with external services like Redis, Celery, and Mailchimp. The project is structured with a Django backend and uses Django REST Framework (DRF) for API development.
+The **2077-CMS** project is a custom-built content management system (CMS) designed to manage and publish articles with advanced features such as scheduling, filtering by status, and integration with external services like Redis, Celery, and Django-Mail. The project is structured with a Django backend and uses Django REST Framework (DRF) for API development. The Django backend is consumed on the frontend built with Astro.
 
 ## Features
 
@@ -17,7 +17,7 @@ The **2077-CMS** project is a custom-built content management system (CMS) desig
 
 ### 3. Newsletter Integration
 - Users can subscribe to a newsletter where article threads are automatically sent to their email addresses.
-- **Mailchimp** is used for handling newsletters, including subscription management and email delivery.
+- **Django-Mail** is used for handling newsletters, including subscription management and email delivery.
 - Users have the ability to unsubscribe from the newsletter.
 
 ### 4. Scheduling and Periodic Tasks
@@ -51,8 +51,8 @@ The **2077-CMS** project is a custom-built content management system (CMS) desig
 - Two instances of Redis are running, with one configured on port **6378** to avoid conflicts with the default Redis instance on port **6379**.
 - Background saving and snapshotting are carefully managed to avoid performance issues and data loss.
 
-### 4. Mailchimp Integration
-- Mailchimp API is used to manage email lists and send newsletters.
+### 4. Django-Mail Integration
+- Django-Mail Library is used to manage email lists and send newsletters.
 - Users can subscribe and unsubscribe from newsletters through the CMS interface.
 
 ---
@@ -85,7 +85,7 @@ The **2077-CMS** project is a custom-built content management system (CMS) desig
 ## Future Enhancements
 
 ### Multi-Project Email Content
-- Consider integrating a feature that allows Mailchimp to generate email content from articles across multiple projects.
+- Consider integrating a feature that allows Django-Mail to generate email content from articles across multiple projects.
 
 ### Further Optimization
 - Explore further optimizations for Redis and Celery to improve performance, especially under high load conditions.
@@ -97,8 +97,9 @@ This wiki serves as the primary documentation for the 2077-CMS project. It shoul
 ---
 
 ## Contributors
-
-- **[Happy Felix Chukwuma](https://github.com/happychuks)** - Lead Developer
+- **[Chijindu Julian](https://github.com/chijindujulian)** - Tech Lead
+- **[Happy Felix Chukwuma](https://github.com/happychuks)** - Project Lead Developer
+- **[Ian K. Guimarães](https://github.com/iankressin)** - [Core Contributor]
 - **[Ayomide Alonge](https://github.com/S13G)** - [Contributor]
 
 ## License
