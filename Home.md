@@ -97,7 +97,7 @@ This wiki serves as the primary documentation for the 2077-CMS project. It shoul
 ---
 
 ## Contributors
-- **[Chijindu Julian](https://github.com/chijindujulian)** - Tech Lead
+- **[Chijindu Julian](https://github.com/losndu)** - Tech Lead
 - **[Happy Felix Chukwuma](https://github.com/happychuks)** - Project Lead Developer
 - **[Ian K. Guimarães](https://github.com/iankressin)** - [Core Contributor]
 - **[Ayomide Alonge](https://github.com/S13G)** - [Contributor]
